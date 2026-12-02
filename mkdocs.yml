@@ -6,10 +6,10 @@ repo_name: carvalhocaio/densho
 
 theme:
   name: material
+  logo: assets/favicon.svg
+  favicon: assets/favicon.svg
   icon:
-    logo: material/book-open-page-variant
     repo: fontawesome/brands/github
-  favicon: material/book-open-page-variant
   font:
     text: Inter
     code: JetBrains Mono
