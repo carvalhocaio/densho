@@ -1,0 +1,13 @@
+[project]
+name = "densho"
+version = "0.1.0"
+description = "Technical scrolls, system architecture, and continuous engineering study logs."
+authors = [
+    { name = "Caio Carvalho", email = "caiocarvalho.py@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mkdocs-git-revision-date-localized-plugin>=1.7.3",
+    "mkdocs-material>=9.8.2",
+    "mkdocs-minify-plugin>=0.8.0",
+]
