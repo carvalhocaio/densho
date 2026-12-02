@@ -3,13 +3,13 @@ tags:
   - ai-agents
 ---
 
-# AI & Agents
+# IA & Agentes
 
-Study logs covering Large Language Models, agentic workflows, stateful orchestration with LangGraph, evaluation harnesses, and prompt/context engineering.
+Registros de estudo sobre Large Language Models, fluxos agênticos, orquestração com estado usando LangGraph, pipelines de avaliação e engenharia de contexto.
 
-## Focus Areas
+## Áreas de Foco
 
-- **Agentic Workflows:** Tool use, planning loops, memory architectures, and multi-agent coordination.
-- **LangGraph:** State machines, checkpointing, human-in-the-loop patterns, and streaming.
-- **Evaluations:** LLM-as-a-judge, deterministic assertions, regression datasets, and observability.
-- **Context Engineering:** Retrieval strategies, prompt compression, and structured outputs.
+- **Fluxos Agênticos:** Uso de ferramentas (*tool use*), loops de planejamento, arquiteturas de memória e coordenação multiagente.
+- **LangGraph:** Máquinas de estado, *checkpointing*, padrões *human-in-the-loop* e streaming.
+- **Avaliações (Evals):** LLM-as-a-judge, asserções determinísticas, datasets de regressão e observabilidade.
+- **Engenharia de Contexto:** Estratégias de recuperação (*retrieval*), compressão de prompts e saídas estruturadas.

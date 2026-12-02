@@ -1,47 +1,65 @@
-# densho
+---
+hide:
+  - navigation
+  - toc
+---
 
-> Technical scrolls, system architecture, and continuous engineering study logs.
+# densho — 伝書
+
+> *"O que não é escrito é esquecido; o que não é estruturado não pode ser dominado."*
+
+Na cultura e nas artes marciais tradicionais japonesas, um **Densho** (*pergaminho de transmissão*) é o registro curado de princípios, arquiteturas e lições conquistadas na prática. Não é um rascunho solto de anotações passageiras — é um manual destilado por meio de estudo deliberado.
+
+Este repositório funciona como meu registro vivo de engenharia: um espaço para dissecar sistemas complexos, documentar modelos mentais e transformar investigações técnicas em referências permanentes e estruturadas.
+
+---
+
+## Trilhas de Estudo
 
 <div class="grid cards" markdown>
 
--   :material-robot-outline:{ .lg .middle } **AI & Agents**
+-   :material-robot-outline:{ .lg .middle } **IA & Agentes**
 
     ---
 
-    LLMs, agentic workflows, LangGraph, evaluations, and prompt/context engineering.
+    LLMs, fluxos agênticos com estado, LangGraph, pipelines de avaliação e engenharia de contexto.
 
-    [:octicons-arrow-right-24: Explore track](ai-agents/index.md)
+    [:octicons-arrow-right-24: Explorar trilha](ai-agents/index.md)
 
--   :material-sitemap-outline:{ .lg .middle } **Architecture**
-
-    ---
-
-    System design, distributed systems, messaging patterns, and architectural decisions.
-
-    [:octicons-arrow-right-24: Explore track](architecture/index.md)
-
--   :material-code-braces:{ .lg .middle } **Software Engineering**
+-   :material-sitemap-outline:{ .lg .middle } **Arquitetura**
 
     ---
 
-    Python, Go, testing strategies (property-based, mutation testing), and clean code.
+    System design, sistemas distribuídos, mensageria, modelagem de dados e trade-offs arquiteturais.
 
-    [:octicons-arrow-right-24: Explore track](software-engineering/index.md)
+    [:octicons-arrow-right-24: Explorar trilha](architecture/index.md)
+
+-   :material-code-braces:{ .lg .middle } **Engenharia de Software**
+
+    ---
+
+    Python, Go, testes baseados em propriedades e mutação, análise de AST e código limpo.
+
+    [:octicons-arrow-right-24: Explorar trilha](software-engineering/index.md)
 
 -   :material-lightning-bolt-outline:{ .lg .middle } **Today I Learned (TIL)**
 
     ---
 
-    Atomic, fast-lookup technical notes, CLI tricks, and debugging discoveries.
+    Notas técnicas atômicas de consulta rápida, fluxos de CLI e descobertas de causa raiz.
 
-    [:octicons-arrow-right-24: Explore track](til/index.md)
+    [:octicons-arrow-right-24: Explorar trilha](til/index.md)
 
 </div>
 
-## Quick Links
+---
 
-- [Tag Index](tags.md) — Browse all scrolls by topic.
-- [Study Note Template](templates/study-note.md) — Standard structure for new engineering logs.
+## Ciclo de Vida dos Pergaminhos
 
-!!! note "How this Densho is structured"
-    Each track holds deep-dive study notes organized by domain, while **TIL** captures concise, atomic discoveries. Every note tracks its maturity via frontmatter (`draft` → `refined` → `mastered`) and links into the global [Tag Index](tags.md).
+Cada entrada nesta base de conhecimento segue um status explícito de maturidade:
+
+* **`draft`** — Rascunho inicial, experimentos brutos ou hipóteses ainda em validação.
+* **`refined`** — Modelo mental estruturado, exemplos de código testados e casos de borda mapeados.
+* **`mastered`** — Conceitos validados em campo e destilados em princípios arquiteturais claros.
+
+[:material-tag-multiple-outline: Navegar por Tags](tags.md) · [:material-file-document-edit-outline: Template de Nota de Estudo](templates/study-note.md)

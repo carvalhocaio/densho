@@ -5,12 +5,12 @@ tags:
 
 # Today I Learned (TIL)
 
-Atomic, fast-lookup technical notes capturing day-to-day discoveries, CLI flags, language quirks, and debugging resolutions.
+Notas técnicas atômicas e de consulta rápida registrando descobertas do dia a dia, flags de CLI, peculiaridades de linguagens e resoluções de causa raiz.
 
-## Format
+## Formato
 
-Keep TIL entries short, self-contained, and searchable:
+Mantenha as entradas de TIL curtas, autocontidas e fáceis de buscar:
 
-1. **Problem or Question** — What triggered the lookup.
-2. **Solution / Snippet** — The exact command, configuration, or code that works.
-3. **Why it works** — One-paragraph explanation or caveat.
+1. **Problema ou Dúvida** — O que motivou a investigação.
+2. **Solução / Snippet** — O comando exato, configuração ou código que funciona.
+3. **Por que funciona** — Explicação concisa ou ressalva importante.

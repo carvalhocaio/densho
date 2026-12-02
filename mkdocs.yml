@@ -1,11 +1,12 @@
 site_name: densho
-site_description: Technical scrolls, system architecture, and continuous engineering study logs.
+site_description: Pergaminhos técnicos, arquitetura de sistemas e registros contínuos de engenharia.
 site_url: https://carvalhocaio.github.io/densho/
 repo_url: https://github.com/carvalhocaio/densho
 repo_name: carvalhocaio/densho
 
 theme:
   name: material
+  language: pt
   logo: assets/favicon.svg
   favicon: assets/favicon.svg
   icon:
@@ -19,13 +20,13 @@ theme:
       accent: red
       toggle:
         icon: material/weather-sunny
-        name: Switch to light mode
+        name: Alternar para modo claro
     - scheme: default
       primary: black
       accent: red
       toggle:
         icon: material/weather-night
-        name: Switch to dark mode
+        name: Alternar para modo escuro
   features:
     - navigation.instant
     - navigation.tracking
@@ -42,9 +43,11 @@ theme:
     - content.tabs.link
 
 plugins:
-  - search
+  - search:
+      lang: pt
   - tags
   - git-revision-date-localized:
+      locale: pt
       enable_creation_date: true
       type: date
       fallback_to_build_date: true
@@ -89,12 +92,12 @@ extra_javascript:
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 nav:
-  - Home: index.md
-  - AI & Agents:
+  - Início: index.md
+  - IA & Agentes:
       - ai-agents/index.md
-  - Architecture:
+  - Arquitetura:
       - architecture/index.md
-  - Software Engineering:
+  - Engenharia de Software:
       - software-engineering/index.md
   - TIL:
       - til/index.md

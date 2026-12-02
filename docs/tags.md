@@ -1,5 +1,5 @@
-# Tags
+# Índice de Tags
 
-Browse all study logs and technical notes by topic.
+Navegue por todos os registros de estudo e notas técnicas por tópico.
 
 <!-- material/tags -->

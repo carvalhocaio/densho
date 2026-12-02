@@ -4,36 +4,36 @@ tags:
 status: draft # draft | refined | mastered
 ---
 
-# Title
+# Título
 
-## Context & Core Problem
+## Contexto & Problema Central
 
-Briefly describe the problem being solved, the motivation, and the constraints.
+Descreva brevemente o problema resolvido, a motivação e as restrições.
 
-## Mental Model / Architecture
+## Modelo Mental / Arquitetura
 
-Explain the core mechanism or conceptual model.
+Explique o mecanismo central ou o modelo conceitual.
 
 ```mermaid
 flowchart LR
-    A[Input] --> B[Process]
-    B --> C[Output]
+    A[Entrada] --> B[Processo]
+    B --> C[Saída]
 ```
 
-## Implementation / Code Walkthrough
+## Implementação
 
-Provide minimal, runnable snippets or walkthroughs of the key parts.
+Apresente trechos mínimos e executáveis ou um guia das partes principais.
 
 ```python
 def example() -> None:
     pass
 ```
 
-## Edge Cases & Trade-offs
+## Casos de Borda & Trade-offs
 
-- **Trade-off:** What is gained vs. what is sacrificed.
-- **Edge Case:** Failure modes, limits, or boundary conditions.
+- **Trade-off:** O que se ganha vs. o que se sacrifica.
+- **Caso de Borda:** Modos de falha, limites ou condições de contorno.
 
-## References
+## Referências
 
-- [Reference Title](https://example.com)
+- [Título da Referência](https://example.com)

@@ -3,12 +3,12 @@ tags:
   - software-engineering
 ---
 
-# Software Engineering
+# Engenharia de Software
 
-Study logs covering Python, Go, testing strategies, concurrency models, and clean code craft.
+Registros de estudo sobre Python, Go, estratégias de testes, modelos de concorrência e código limpo.
 
-## Focus Areas
+## Áreas de Foco
 
-- **Python & Go:** Idiomatic patterns, type systems, memory/performance profiling, and concurrency.
-- **Testing Strategies:** Property-based testing, mutation testing, contract tests, and test doubles.
-- **Clean Code & Design:** Domain modeling, dependency inversion, error handling, and refactoring.
+- **Python & Go:** Padrões idiomáticos, sistemas de tipos, profiling de memória/desempenho e concorrência.
+- **Estratégias de Teste:** Testes baseados em propriedades (*property-based*), testes de mutação, testes de contrato e *test doubles*.
+- **Código Limpo & Design:** Modelagem de domínio, inversão de dependência, tratamento de erros e refatoração.
