@@ -13,3 +13,7 @@ Registros de estudo sobre Large Language Models, fluxos agênticos, orquestraç�
 - **LangGraph:** Máquinas de estado, *checkpointing*, padrões *human-in-the-loop* e streaming.
 - **Avaliações (Evals):** LLM-as-a-judge, asserções determinísticas, datasets de regressão e observabilidade.
 - **Engenharia de Contexto:** Estratégias de recuperação (*retrieval*), compressão de prompts e saídas estruturadas.
+
+## Pergaminhos em Destaque
+
+- **[Modernização de Legados com IA](legacy-modernization-with-ai.md)** (`mastered`) — Abordagem *evidence-first*, escada de tratamento, níveis de segurança `L0`–`L4` e arquitetura de *Agent Skills* cognitivas e híbridas.

@@ -95,6 +95,7 @@ nav:
   - Início: index.md
   - IA & Agentes:
       - ai-agents/index.md
+      - Modernização de Legados com IA: ai-agents/legacy-modernization-with-ai.md
   - Arquitetura:
       - architecture/index.md
   - Engenharia de Software:

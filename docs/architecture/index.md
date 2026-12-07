@@ -13,3 +13,7 @@ Registros de estudo sobre system design, sistemas distribuídos, garantias de me
 - **Mensageria & Streaming:** Arquiteturas orientadas a eventos, padrão *outbox*, *backpressure* e semânticas de entrega.
 - **System Design:** Trade-offs de escalabilidade, topologias de cache, *rate limiting* e motores de armazenamento.
 - **Decisões Arquiteturais:** Contexto, restrições, alternativas consideradas e consequências.
+
+## Leituras Relacionadas
+
+- **[Modernização de Legados com IA](../ai-agents/legacy-modernization-with-ai.md)** — As Partes I e II abordam arquitetura de sistemas legados, costuras de Feathers (*seams*), testes de caracterização e padrões *Strangler Fig* e Camada Anticorrupção.
