@@ -2,30 +2,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://carvalhocaio.github.io/densho/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://carvalhocaio.github.io/densho/tags/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://carvalhocaio.github.io/densho/ai-agents/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://carvalhocaio.github.io/densho/ai-agents/legacy-modernization-with-ai/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://carvalhocaio.github.io/densho/architecture/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://carvalhocaio.github.io/densho/software-engineering/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-09</lastmod>
+    </url>
+    <url>
+         <loc>https://carvalhocaio.github.io/densho/software-engineering/test-oracle-quality-and-mutation-testing/</loc>
+         <lastmod>2026-12-09</lastmod>
     </url>
     <url>
          <loc>https://carvalhocaio.github.io/densho/til/</loc>
-         <lastmod>2026-12-07</lastmod>
+         <lastmod>2026-12-09</lastmod>
     </url>
 </urlset>
