@@ -100,6 +100,7 @@ nav:
       - Arquitetura Zero-Trust para Agentes: ai-agents/zero-trust-agent-triage-and-boundaries.md
       - Anatomia do Agentic Loop e ACI: ai-agents/agentic-loop-and-tool-ergonomics.md
       - Engenharia de Avaliação de LLMs e Meta-Avaliação: ai-agents/llm-eval-harnesses-and-meta-evaluation.md
+      - Agentic Harnesses e Orquestração no ADK: ai-agents/agentic-harnesses-and-deterministic-orchestration.md
   - Arquitetura:
       - architecture/index.md
       - Memória Arquitetural Local-First e MCP: architecture/local-first-architectural-memory-mcp.md
