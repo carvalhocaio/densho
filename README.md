@@ -28,3 +28,7 @@ uv run mkdocs build --strict
 2. Update the YAML frontmatter (`tags` and `status`: `draft` | `refined` | `mastered`).
 3. Add the page to `nav` in `mkdocs.yml` if you want it pinned in the sidebar navigation.
 4. Run `uv run mkdocs build --strict` to verify links, plugins, and formatting before committing.
+
+## Canonical Source Policy
+
+`densho` is the canonical knowledge base for distilled engineering theory and architectural scrolls. External self-citations in scroll references must point exclusively to primary GitHub repositories, academic/technical literature, or internal `densho` cross-references — never to `dev.to` / `DEV Community`.

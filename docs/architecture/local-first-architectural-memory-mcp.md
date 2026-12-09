@@ -165,7 +165,6 @@ Quando equipes acoplam repositórios externos a agentes de código sem disciplin
 
 ### Implementação de Referência e Pergaminhos Relacionados
 
-* **CARVALHO, Caio.** *Dando memória arquitetural aos seus agentes de CLI: construindo um servidor MCP local para seus repositórios do GitHub*. DEV Community, nov. 2026. Disponível em: [https://dev.to/carvalhocaio/dando-memoria-arquitetural-aos-seus-agentes-de-cli-construindo-um-servidor-mcp-local-para-seus-3j6m](https://dev.to/carvalhocaio/dando-memoria-arquitetural-aos-seus-agentes-de-cli-construindo-um-servidor-mcp-local-para-seus-3j6m).
 * **CARVALHO, Caio.** *github-vault-mcp: Local-First MCP Server with SQLite FTS5 & FastMCP*. Disponível em: [https://github.com/carvalhocaio/github-vault-mcp](https://github.com/carvalhocaio/github-vault-mcp).
 * **CARVALHO, Caio.** *Modernização de Legados com IA — Escala de Segurança L0 a L4 e Skills Híbridas*. Densho, 2026. Disponível em: [Modernização de Legados com IA](../ai-agents/legacy-modernization-with-ai.md).
 * **CARVALHO, Caio.** *Qualidade de Oráculos de Teste, AST e Mutation Testing*. Densho, 2026. Disponível em: [Qualidade de Oráculos de Teste, AST e Mutation Testing](../software-engineering/test-oracle-quality-and-mutation-testing.md).
