@@ -247,3 +247,6 @@ Essa arquitetura completa fecha o ciclo da disciplina de engenharia aplicada a a
 ### Arquitetura de Sistemas e Protocolos Agênticos
 * **WULF, William A. et al.** *HYDRA: The Kernel of a Multiprocessor Operating System*. Communications of the ACM, v. 17, n. 6, p. 337–345, jun. 1974. *(Formulação original do princípio de Separação entre Mecanismo e Política).*
 * **NII, H. Penny.** *The Blackboard Model of Problem Solving and the Evolution of Blackboard Architectures*. AI Magazine, v. 7, n. 2, p. 38–53, 1986. *(Fundamento arquitetural para composição de agentes via artefatos compartilhados).*
+
+### Pergaminhos Relacionados
+* **CARVALHO, Caio.** *Qualidade de Oráculos de Teste, AST e Mutation Testing*. Densho, 2026. Disponível em: [Qualidade de Oráculos de Teste, AST e Mutation Testing](../software-engineering/test-oracle-quality-and-mutation-testing.md).

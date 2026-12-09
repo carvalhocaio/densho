@@ -100,6 +100,7 @@ nav:
       - architecture/index.md
   - Engenharia de Software:
       - software-engineering/index.md
+      - Qualidade de Oráculos de Teste, AST e Mutation Testing: software-engineering/test-oracle-quality-and-mutation-testing.md
   - TIL:
       - til/index.md
   - Tags: tags.md
