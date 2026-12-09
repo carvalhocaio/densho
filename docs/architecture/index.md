@@ -14,6 +14,10 @@ Registros de estudo sobre system design, sistemas distribuídos, garantias de me
 - **System Design:** Trade-offs de escalabilidade, topologias de cache, *rate limiting* e motores de armazenamento.
 - **Decisões Arquiteturais:** Contexto, restrições, alternativas consideradas e consequências.
 
+## Pergaminhos em Destaque
+
+- **[Memória Arquitetural Local-First, Indexação Lexical e MCP](local-first-architectural-memory-mcp.md)** (`mastered`) — Contexto persistente para agentes de CLI, recuperação lexical BM25 com SQLite FTS5 versus busca vetorial, sincronização incremental e design de interfaces MCP.
+
 ## Leituras Relacionadas
 
 - **[Modernização de Legados com IA](../ai-agents/legacy-modernization-with-ai.md)** — As Partes I e II abordam arquitetura de sistemas legados, costuras de Feathers (*seams*), testes de caracterização e padrões *Strangler Fig* e Camada Anticorrupção.

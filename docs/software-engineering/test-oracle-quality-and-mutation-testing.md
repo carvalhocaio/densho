@@ -184,3 +184,4 @@ Para atingir o nível de segurança **L4** (barreira automatizada de alta confia
 
 * **CARVALHO, Caio.** *Kurogane: AI-Driven Python Testing Pipeline (AST, Hypothesis & Mutation Testing)*. Disponível em: [https://github.com/carvalhocaio/kurogane](https://github.com/carvalhocaio/kurogane).
 * **CARVALHO, Caio.** *Modernização de Legados com IA — Escala de Segurança L0 a L4 e Skills Híbridas*. Densho, 2026. Disponível em: [Modernização de Legados com IA](../ai-agents/legacy-modernization-with-ai.md).
+* **CARVALHO, Caio.** *Memória Arquitetural Local-First, Indexação Lexical e MCP*. Densho, 2026. Disponível em: [Memória Arquitetural Local-First, Indexação Lexical e MCP](../architecture/local-first-architectural-memory-mcp.md).

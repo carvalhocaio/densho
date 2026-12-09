@@ -99,6 +99,7 @@ nav:
       - Modernização de Legados com IA: ai-agents/legacy-modernization-with-ai.md
   - Arquitetura:
       - architecture/index.md
+      - Memória Arquitetural Local-First e MCP: architecture/local-first-architectural-memory-mcp.md
   - Engenharia de Software:
       - software-engineering/index.md
       - Qualidade de Oráculos de Teste, AST e Mutation Testing: software-engineering/test-oracle-quality-and-mutation-testing.md
