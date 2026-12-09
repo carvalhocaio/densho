@@ -17,3 +17,4 @@ Registros de estudo sobre Large Language Models, fluxos agênticos, orquestraç�
 ## Pergaminhos em Destaque
 
 - **[Modernização de Legados com IA](legacy-modernization-with-ai.md)** (`mastered`) — Abordagem *evidence-first*, escada de tratamento, níveis de segurança `L0`–`L4` e arquitetura de *Agent Skills* cognitivas e híbridas.
+- **[Arquitetura Zero-Trust para Agentes e Contenção de Entradas Hostis](zero-trust-agent-triage-and-boundaries.md)** (`mastered`) — Separação entre plano de controle e plano de dados em LLMs, defesa contra *prompt injection*, perímetro determinístico e máquinas de estado para triagem segura.

@@ -97,6 +97,7 @@ nav:
   - IA & Agentes:
       - ai-agents/index.md
       - Modernização de Legados com IA: ai-agents/legacy-modernization-with-ai.md
+      - Arquitetura Zero-Trust para Agentes: ai-agents/zero-trust-agent-triage-and-boundaries.md
   - Arquitetura:
       - architecture/index.md
       - Memória Arquitetural Local-First e MCP: architecture/local-first-architectural-memory-mcp.md
