@@ -42,13 +42,13 @@ Este repositório funciona como meu registro vivo de engenharia: um espaço para
 
     [:octicons-arrow-right-24: Explorar trilha](software-engineering/index.md)
 
--   :material-lightning-bolt-outline:{ .lg .middle } **Today I Learned (TIL)**
+-   :material-tag-multiple-outline:{ .lg .middle } **Índice de Tags**
 
     ---
 
-    Notas técnicas atômicas de consulta rápida, fluxos de CLI e descobertas de causa raiz.
+    Navegação transversal por conceitos, padrões arquiteturais, protocolos e fundamentos teóricos.
 
-    [:octicons-arrow-right-24: Explorar trilha](til/index.md)
+    [:octicons-arrow-right-24: Explorar tags](tags.md)
 
 </div>
 
@@ -62,4 +62,4 @@ Cada entrada nesta base de conhecimento segue um status explícito de maturidade
 * **`refined`** — Modelo mental estruturado, exemplos de código testados e casos de borda mapeados.
 * **`mastered`** — Conceitos validados em campo e destilados em princípios arquiteturais claros.
 
-[:material-tag-multiple-outline: Navegar por Tags](tags.md) · [:material-file-document-edit-outline: Template de Nota de Estudo](templates/study-note.md)
+[:material-file-document-edit-outline: Template de Nota de Estudo](templates/study-note.md)
