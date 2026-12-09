@@ -59,15 +59,15 @@ Solicitar a um LLM que inspecione manualmente um módulo extenso e "escreva test
 Seguindo o princípio da delegação determinística, a extração da topologia do código deve ser executada por um analisador estático da **Árvore Sintática Abstrata (*Abstract Syntax Tree* — AST)** antes de qualquer inferência probabilística:
 
 ```mermaid
-flowchart LR
-    A[Source Code .py] --> B[AST Extractor Determinístico]
-    B --> C[Mapa Estrutural: Assinaturas, Branches, Exceções, Constantes]
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#18181b', 'primaryTextColor': '#f4f4f5', 'primaryBorderColor': '#ef4444', 'lineColor': '#a1a1aa', 'secondaryColor': '#27272a', 'tertiaryColor': '#0f0f11'}}}%%
+flowchart TD
+    A[Código-Fonte .py] --> B[AST Extractor Determinístico]
+    B --> C[Mapa Estrutural: Assinaturas, Branches, Exceções e Constantes]
     C --> D[Síntese Cognitiva: BEHAVIOR.md]
     D --> E[Property-Based Tests via Hypothesis]
     E --> F[Motor de Mutação: mutmut]
     F -->|Sobreviventes| G[Análise de Diffs Residuais]
-    G --> E
-
+    G -->|Novas Propriedades / Fronteiras| E
 ```
 
 O extrator AST percorre o código sem perdas e entrega um inventário exato contendo:
