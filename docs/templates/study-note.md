@@ -1,7 +1,9 @@
 ---
+title: Título do Pergaminho
+description: Resumo objetivo de uma linha sobre o escopo técnico e os fundamentos abordados.
+status: draft # draft | refined | mastered
 tags:
   - topic
-status: draft # draft | refined | mastered
 ---
 
 # Título

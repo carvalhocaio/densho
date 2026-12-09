@@ -62,4 +62,4 @@ Cada entrada nesta base de conhecimento segue um status explícito de maturidade
 * **`refined`** — Modelo mental estruturado, exemplos de código testados e casos de borda mapeados.
 * **`mastered`** — Conceitos validados em campo e destilados em princípios arquiteturais claros.
 
-[:material-file-document-edit-outline: Template de Nota de Estudo](templates/study-note.md)
+[:material-file-document-edit-outline: Template de Nota de Estudo](https://github.com/carvalhocaio/densho/blob/main/docs/templates/study-note.md)

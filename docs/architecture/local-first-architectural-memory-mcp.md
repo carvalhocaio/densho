@@ -105,9 +105,9 @@ O **Model Context Protocol (MCP)** padroniza a fronteira de comunicação entre 
 * **Separação entre mutação e leitura:** servidores de memória arquitetural devem expor exclusivamente contratos determinísticos de **leitura (*read-only*)**, isolando a consulta de conhecimento histórico de ferramentas que executam alterações ou abrem *Pull Requests* na plataforma remota.
 * **Docstrings como contratos de roteamento:** no protocolo MCP, a descrição de cada ferramenta (`@mcp.tool()`) integra diretamente o espaço de decisão do modelo. Contratos vagos levam o agente a ignorar a memória local ou a disparar buscas redundantes na web; contratos explícitos orientam quando invocar a ferramenta (por exemplo, durante o *plan-mode*).
 * **Divulgação progressiva (*Progressive Disclosure*) em três estágios:**
-  1. `search_my_repositories(query, ...)`: retorna apenas metadados ranqueados por BM25 e *snippets* curtos com marcadores de correspondência (`snippet(files_fts, ...)`).
-  2. `get_project_blueprint(repo_name)`: entrega a árvore limpa de arquivos, o `README.md` e os manifestos principais (`pyproject.toml`, `Makefile`, `package.json`) em uma única chamada enxuta.
-  3. `read_repository_file(repo_name, file_path, start_line, end_line)`: executa leitura cirúrgica delimitada por intervalo de linhas apenas nos módulos necessários.
+    1. `search_my_repositories(query, ...)`: retorna apenas metadados ranqueados por BM25 e *snippets* curtos com marcadores de correspondência (`snippet(files_fts, ...)`).
+    2. `get_project_blueprint(repo_name)`: entrega a árvore limpa de arquivos, o `README.md` e os manifestos principais (`pyproject.toml`, `Makefile`, `package.json`) em uma única chamada enxuta.
+    3. `read_repository_file(repo_name, file_path, start_line, end_line)`: executa leitura cirúrgica delimitada por intervalo de linhas apenas nos módulos necessários.
 
 ### 2. Topologia do Pipeline Local-First
 

@@ -72,6 +72,11 @@
   background: rgba(15, 15, 17, 0.4);
 }
 
+[data-md-color-scheme="default"] .mermaid-wrapper {
+  border-color: rgba(0, 0, 0, 0.14);
+  background: #14161b;
+}
+
 .mermaid-wrapper .mermaid {
   display: flex;
   justify-content: center;

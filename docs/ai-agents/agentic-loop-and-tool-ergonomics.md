@@ -81,9 +81,9 @@ Um laço agêntico sem invariantes explícitos de parada transforma qualquer amb
 
 1. **Parada Natural (*Goal Completion*):** o modelo conclui que as observações acumuladas em $s_t$ são suficientes e emite uma resposta textual sem `tool_calls` (`tool_calls == []`).
 2. **Orçamentos Rígidos de Recursos (*Hard Resource Budgets*):** tetos inegociáveis avaliados de forma determinística antes de cada iteração:
-   * Limite de passos ($t \le T_{\max}$, ex.: `max_steps`).
-   * Teto cumulativo de tokens de entrada e saída por execução.
-   * *Timeouts* de tempo de relógio (*wall-clock*) tanto para chamadas ao LLM quanto para execução individual de ferramentas.
+    * Limite de passos ($t \le T_{\max}$, ex.: `max_steps`).
+    * Teto cumulativo de tokens de entrada e saída por execução.
+    * *Timeouts* de tempo de relógio (*wall-clock*) tanto para chamadas ao LLM quanto para execução individual de ferramentas.
 3. **Detecção de Ciclos Degenerados (*Degenerate Cycle Detection*):** monitoramento determinístico de assinaturas de chamada `(tool_name, normalized_args)` repetidas em sequência ou de $k$ observações consecutivas de erro sem alteração de estado. Ao detectar estagnação, o *circuit breaker* aborta o laço e escala o diagnóstico em vez de insistir em novas iterações.
 
 ### 2. Compressão de Observações e Higiene de Histórico
