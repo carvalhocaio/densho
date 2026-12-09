@@ -17,6 +17,7 @@ Registros de estudo sobre system design, sistemas distribuídos, garantias de me
 ## Pergaminhos em Destaque
 
 - **[Memória Arquitetural Local-First, Indexação Lexical e MCP](local-first-architectural-memory-mcp.md)** (`mastered`) — Contexto persistente para agentes de CLI, recuperação lexical BM25 com SQLite FTS5 versus busca vetorial, sincronização incremental e design de interfaces MCP.
+- **[Engenharia de Contexto como Memória Virtual: Sessões, Artefatos e Caching](context-engineering-and-virtual-memory.md)** (`mastered`) — Hierarquia de contexto inspirada no Google ADK (`Session`, `State`, `Memory`, `Artifacts`), *lazy-loading*, compactação em janela deslizante e *prefix caching*.
 
 ## Leituras Relacionadas
 
