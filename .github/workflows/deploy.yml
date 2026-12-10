@@ -26,8 +26,8 @@ jobs:
       - name: Install dependencies
         run: uv sync --locked
 
-      - name: Validate strict MkDocs build
-        run: uv run mkdocs build --strict
+      - name: Validate strict MkDocs build and docs checks
+        run: make check
 
       - name: Configure Git for gh-deploy
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'

@@ -36,6 +36,7 @@ theme:
     - navigation.expand
     - navigation.indexes
     - navigation.top
+    - navigation.footer
     - search.suggest
     - search.highlight
     - content.code.copy
@@ -91,6 +92,14 @@ extra_javascript:
   - javascripts/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
   - javascripts/mermaid-zoom.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/carvalhocaio/densho
+      name: Repositório no GitHub
+
+copyright: "densho — 伝書 · Caio Carvalho"
 
 nav:
   - Início: index.md

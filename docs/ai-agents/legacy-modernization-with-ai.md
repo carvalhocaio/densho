@@ -191,6 +191,15 @@ Na prática da engenharia de software, skills puramente cognitivas e skills híb
 1. **Na entrada do desconhecido (Níveis `L0` a `L2`):** utiliza-se uma skill puramente cognitiva (como a `doc-and-modernize`) para mapear o terreno hostil, resolver contradições entre arquivos de configuração, isolar as costuras externas (*seams*) e decidir onde aplicar `Keep`, `Upgrade`, `Swap` ou `Wrap`.
 2. **Na blindagem do núcleo extraído (Níveis `L3` a `L4`):** uma vez que o componente crítico foi isolado ou extraído para uma fatia moderna, entra em cena a skill híbrida (como a arquitetura do *kurogane*). Ela usa análise estática determinística para extrair cada bifurcação da regra de negócio, gera testes baseados em propriedades e valida a blindagem através de *mutation testing*.
 
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#18181b', 'primaryTextColor': '#f4f4f5', 'primaryBorderColor': '#ef4444', 'lineColor': '#a1a1aa', 'secondaryColor': '#27272a', 'tertiaryColor': '#0f0f11'}}}%%
+flowchart TD
+    A["Sistema Legado Opaco (L0–L2)"] -->|"Skill Cognitiva (doc-and-modernize)"| B["INVENTORY.md Auditado (documented / inferred / unverified)"]
+    B -->|"Isolamento de Costuras (Seams) e Escada"| C["Fatia Vertical ou Núcleo Extraído"]
+    C -->|"Skill Híbrida (AST Extractor)"| D["BEHAVIOR.md e Invariantes de Domínio"]
+    D -->|"Property-Based + Mutation Hunt (mutmut)"| E["Barreira Verificada no CI (L3–L4)"]
+```
+
 ---
 
 ## Parte V — Antipadrões, Composição e Avaliação de Protocolos
@@ -251,3 +260,7 @@ Essa arquitetura completa fecha o ciclo da disciplina de engenharia aplicada a a
 ### Pergaminhos Relacionados
 * **CARVALHO, Caio.** *Qualidade de Oráculos de Teste, AST e Mutation Testing*. Densho, 2026. Disponível em: [Qualidade de Oráculos de Teste, AST e Mutation Testing](../software-engineering/test-oracle-quality-and-mutation-testing.md).
 * **CARVALHO, Caio.** *Memória Arquitetural Local-First, Indexação Lexical e MCP*. Densho, 2026. Disponível em: [Memória Arquitetural Local-First, Indexação Lexical e MCP](../architecture/local-first-architectural-memory-mcp.md).
+* **CARVALHO, Caio.** *Arquitetura Zero-Trust para Agentes e Contenção de Entradas Hostis*. Densho, 2026. Disponível em: [Arquitetura Zero-Trust para Agentes e Contenção de Entradas Hostis](zero-trust-agent-triage-and-boundaries.md).
+* **CARVALHO, Caio.** *Anatomia Formal do Agentic Loop e Ergonomia de Ferramentas (ACI)*. Densho, 2026. Disponível em: [Anatomia Formal do Agentic Loop e Ergonomia de Ferramentas (ACI)](agentic-loop-and-tool-ergonomics.md).
+* **CARVALHO, Caio.** *Engenharia de Avaliação de LLMs, Eval Harnesses e Meta-Avaliação*. Densho, 2026. Disponível em: [Engenharia de Avaliação de LLMs, Eval Harnesses e Meta-Avaliação](llm-eval-harnesses-and-meta-evaluation.md).
+* **CARVALHO, Caio.** *Engenharia de Contexto como Memória Virtual: Sessões, Artefatos e Caching*. Densho, 2026. Disponível em: [Engenharia de Contexto como Memória Virtual: Sessões, Artefatos e Caching](../architecture/context-engineering-and-virtual-memory.md).

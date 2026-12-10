@@ -16,3 +16,9 @@ Registros de estudo sobre Python, Go, estratégias de testes, modelos de concorr
 ## Pergaminhos em Destaque
 
 - **[Qualidade de Oráculos de Teste, AST e Mutation Testing](test-oracle-quality-and-mutation-testing.md)** (`mastered`) — Ilusão da cobertura, Problema do Oráculo, extração determinística via AST, *Property-Based Testing*, análise de mutação e o pipeline fechado *Kurogane*.
+
+## Leituras Relacionadas
+
+- **[Modernização de Legados com IA](../ai-agents/legacy-modernization-with-ai.md)** — Escala de segurança `L0`–`L4` e integração do pipeline *Kurogane* com *Agent Skills* híbridas.
+- **[Engenharia de Avaliação de LLMs, Eval Harnesses e Meta-Avaliação](../ai-agents/llm-eval-harnesses-and-meta-evaluation.md)** — Conexão entre oráculos de teste fracos e regressões em avaliações de LLMs.
+- **[Memória Arquitetural Local-First, Indexação Lexical e MCP](../architecture/local-first-architectural-memory-mcp.md)** — Arquitetura em camadas e SQLite FTS5/BM25 em Python.
