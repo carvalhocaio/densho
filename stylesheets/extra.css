@@ -55,6 +55,37 @@
   background: rgba(255, 255, 255, 0.3);
 }
 
+[data-md-color-scheme="default"]::-webkit-scrollbar-thumb,
+[data-md-color-scheme="default"] ::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.18);
+}
+
+[data-md-color-scheme="default"]::-webkit-scrollbar-thumb:hover,
+[data-md-color-scheme="default"] ::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/* Prevent Material's accent red from flooding sidebar/TOC scrollbars on hover/focus */
+.md-sidebar__scrollwrap,
+.md-sidebar__scrollwrap:hover,
+.md-sidebar__scrollwrap:focus-within,
+.md-search__scrollwrap,
+.md-search__scrollwrap:hover,
+.md-typeset pre > code,
+.md-typeset pre > code:hover {
+  scrollbar-color: rgba(161, 161, 170, 0.32) transparent;
+  scrollbar-width: thin;
+}
+
+.md-sidebar__scrollwrap:hover::-webkit-scrollbar-thumb,
+.md-sidebar__scrollwrap:focus-within::-webkit-scrollbar-thumb,
+.md-sidebar__scrollwrap:hover::-webkit-scrollbar-thumb:hover,
+.md-sidebar__scrollwrap:focus-within::-webkit-scrollbar-thumb:hover,
+.md-search__scrollwrap::-webkit-scrollbar-thumb:hover,
+.md-typeset pre > code::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(161, 161, 170, 0.48);
+}
+
 @media screen and (min-width: 45em) {
   .md-typeset .grid.cards > ul,
   .md-typeset .grid.cards > ol {
