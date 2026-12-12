@@ -128,8 +128,8 @@ Cada *worker* é um processo completo do sistema operacional com espaço de ende
 
 * **Vantagens:** isolamento total de falhas (um *segfault* em extensão C ou vazamento de memória em um *worker* não corrompe o processo coordenador) e compatibilidade universal com qualquer biblioteca Python existente.
 * **Custos estruturais:**
-  * **Latência de inicialização e memória:** criar processos (especialmente via `spawn`, padrão seguro em sistemas modernos para evitar *deadlocks* de *fork* com *threads* ativas) replica tabelas de importação e estruturas do interpretador. Mesmo com `fork` em Linux, o mecanismo de *Copy-on-Write* (CoW) das páginas de memória do kernel é rapidamente invalidado em Python porque a simples leitura de objetos compartilhados incrementa `ob_refcnt`, sujando páginas inteiras e multiplicando o consumo de RSS.
-  * **Sobrecarga de serialização (IPC):** toda passagem de argumentos e retornos atravessa *pipes* ou *sockets* via `pickle` (exceto quando explicitamente estruturada sobre `multiprocessing.shared_memory`), podendo anular o ganho de paralelismo se o custo de serializar superar o custo computacional da tarefa.
+    * **Latência de inicialização e memória:** criar processos (especialmente via `spawn`, padrão seguro em sistemas modernos para evitar *deadlocks* de *fork* com *threads* ativas) replica tabelas de importação e estruturas do interpretador. Mesmo com `fork` em Linux, o mecanismo de *Copy-on-Write* (CoW) das páginas de memória do kernel é rapidamente invalidado em Python porque a simples leitura de objetos compartilhados incrementa `ob_refcnt`, sujando páginas inteiras e multiplicando o consumo de RSS.
+    * **Sobrecarga de serialização (IPC):** toda passagem de argumentos e retornos atravessa *pipes* ou *sockets* via `pickle` (exceto quando explicitamente estruturada sobre `multiprocessing.shared_memory`), podendo anular o ganho de paralelismo se o custo de serializar superar o custo computacional da tarefa.
 
 ### 2. Múltiplos Subinterpreters (`concurrent.interpreters` — PEP 684 / PEP 734)
 
