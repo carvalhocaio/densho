@@ -1,6 +1,6 @@
 ---
-title: Concorrência Moderna em Python: Event Loop, Structured Concurrency e Isolamento CPU-Bound
-description: Anatomia do event loop cooperativo, concorrência estruturada com TaskGroup, impacto do GIL, execução free-threaded (PEP 703) e subinterpreters (PEP 734) em sistemas de alto desempenho.
+title: "Concorrência Moderna em Python: Event Loop, Structured Concurrency e Isolamento CPU-Bound"
+description: "Anatomia do event loop cooperativo, concorrência estruturada com TaskGroup, impacto do GIL, execução free-threaded (PEP 703) e subinterpreters (PEP 734) em sistemas de alto desempenho."
 status: mastered
 tags:
   - software-engineering
