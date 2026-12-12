@@ -22,12 +22,12 @@ Build the static site with strict validation:
 uv run mkdocs build --strict
 ```
 
-## Adding New Notes
+## Adding New Scrolls
 
-1. Copy `docs/templates/study-note.md` into the target track directory (`docs/ai-agents/`, `docs/architecture/`, or `docs/software-engineering/`).
-2. Update the YAML frontmatter (`tags` and `status`: `draft` | `refined` | `mastered`).
-3. Add the page to `nav` in `mkdocs.yml` if you want it pinned in the sidebar navigation.
-4. Run `uv run mkdocs build --strict` to verify links, plugins, and formatting before committing.
+1. Create a new `.md` scroll in the target track directory (`docs/ai-agents/`, `docs/architecture/`, or `docs/software-engineering/`).
+2. Set the YAML frontmatter (`title`, `description`, `status`: `draft` | `refined` | `mastered`, and `tags`), quoting values that contain colons.
+3. Register the scroll in `nav` in `mkdocs.yml` and in the track's `index.md`.
+4. Run `make check` (`uv run mkdocs build --strict` and `scripts/check_docs.py`) to verify links, YAML frontmatter, plugins, and formatting before committing.
 
 ## Canonical Source Policy
 
