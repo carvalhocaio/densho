@@ -16,6 +16,7 @@ Registros de estudo sobre Python, Go, estratégias de testes, modelos de concorr
 ## Pergaminhos em Destaque
 
 - **[Qualidade de Oráculos de Teste, AST e Mutation Testing](test-oracle-quality-and-mutation-testing.md)** (`mastered`) — Ilusão da cobertura, Problema do Oráculo, extração determinística via AST, *Property-Based Testing*, análise de mutação e o pipeline fechado *Kurogane*.
+- **[Concorrência Moderna em Python: Event Loop, Structured Concurrency e Isolamento CPU-Bound](modern-python-concurrency.md)** (`mastered`) — Anatomia do *event loop* em `asyncio`, concorrência estruturada com `TaskGroup`, limites da Lei de Amdahl, impacto do GIL, subinterpreters (PEP 734) e execução *free-threaded* (PEP 703).
 
 ## Leituras Relacionadas
 
