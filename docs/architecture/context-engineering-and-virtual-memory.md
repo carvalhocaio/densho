@@ -1,6 +1,6 @@
 ---
-title: Engenharia de Contexto como Memória Virtual: Sessões, Artefatos e Caching
-description: Arquitetura de hierarquia de contexto inspirada no Google ADK, separação entre estado estruturado e histórico, lazy-loading de artefatos, compactação e prefix caching.
+title: "Engenharia de Contexto como Memória Virtual: Sessões, Artefatos e Caching"
+description: "Arquitetura de hierarquia de contexto inspirada no Google ADK, separação entre estado estruturado e histórico, lazy-loading de artefatos, compactação e prefix caching."
 status: mastered
 tags:
   - architecture

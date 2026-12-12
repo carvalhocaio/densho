@@ -4,6 +4,8 @@ import pathlib
 import re
 import sys
 
+import yaml
+
 DOCS_DIR = pathlib.Path("docs")
 NESTED_LIST_RE = re.compile(r"^( {1,3})([-*]|\d+\.) ")
 FORBIDDEN_SOURCE_RE = re.compile(r"dev\.to|dev community", re.IGNORECASE)
@@ -14,7 +16,22 @@ def main() -> int:
     errors: list[str] = []
     for path in sorted(DOCS_DIR.rglob("*.md")):
         text = path.read_text(encoding="utf-8")
-        body = text.split("---\n", 2)[2] if text.startswith("---\n") else text
+        if text.startswith("---\n"):
+            parts = text.split("---\n", 2)
+            if len(parts) < 3:
+                errors.append(f"{path}: unclosed YAML frontmatter")
+                continue
+            try:
+                parsed = yaml.safe_load(parts[1])
+            except yaml.YAMLError as exc:
+                errors.append(f"{path}: invalid YAML frontmatter: {exc}")
+                continue
+            if not isinstance(parsed, dict):
+                errors.append(f"{path}: YAML frontmatter must be a mapping")
+                continue
+            body = parts[2]
+        else:
+            body = text
 
         in_fence = False
         for line_no, line in enumerate(body.splitlines(), start=1):
