@@ -186,10 +186,8 @@ A disciplina operacional exige separar **erros transitórios** (rede, *timeout*,
 * **BROOKER, Marc.** *Exponential Backoff And Jitter*. AWS Architecture Blog, mar. 2015. *(Análise quantitativa de contenção sob Retry Storms e formulação de Full Jitter).*
 * **VINTA SOFTWARE.** *Reliable Celery Tasks in Django: How to Stop Losing Them* & *Distributed Systems Engineering Notes*. Disponível em: [https://www.vintasoftware.com/blog/](https://www.vintasoftware.com/blog/).
 
-### Implementações de Referência e Pergaminhos Relacionados
+### Pergaminhos Relacionados
 
-* **CARVALHO, Caio.** *fastapi-idempotency: Idempotency Patterns in FastAPI to Handle Duplicate Requests Safely*. Disponível em: [https://github.com/carvalhocaio/fastapi-idempotency](https://github.com/carvalhocaio/fastapi-idempotency).
-* **CARVALHO, Caio.** *fastapi-queue: Asynchronous Queue System with FastAPI, Celery & Redis*. Disponível em: [https://github.com/carvalhocaio/fastapi-queue](https://github.com/carvalhocaio/fastapi-queue).
 * **CARVALHO, Caio.** *Memória Arquitetural Local-First, Indexação Lexical e MCP*. Densho, 2026. Disponível em: [Memória Arquitetural Local-First, Indexação Lexical e MCP](local-first-architectural-memory-mcp.md).
 * **CARVALHO, Caio.** *Concorrência Moderna em Python: Event Loop, Structured Concurrency e Isolamento CPU-Bound*. Densho, 2026. Disponível em: [Concorrência Moderna em Python: Event Loop, Structured Concurrency e Isolamento CPU-Bound](../software-engineering/modern-python-concurrency.md).
 * **CARVALHO, Caio.** *Arquitetura Zero-Trust para Agentes e Contenção de Entradas Hostis*. Densho, 2026. Disponível em: [Arquitetura Zero-Trust para Agentes e Contenção de Entradas Hostis](../ai-agents/zero-trust-agent-triage-and-boundaries.md).

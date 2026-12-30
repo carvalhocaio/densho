@@ -279,10 +279,8 @@ Com amostras desse tamanho, nenhum dos dois juízes segue o formato de forma com
 * **GOOGLE.** *Agent Development Kit — Evaluation*. Disponível em: [https://adk.dev/evaluate/](https://adk.dev/evaluate/). *(Evalsets, critérios de trajetória e de resposta e execução repetida).*
 * **GOOGLE.** *adk-python*. Código-fonte do ADK para Python, versão 2.16.0. Disponível em: [https://github.com/google/adk-python](https://github.com/google/adk-python). *(Fonte primária dos comportamentos descritos: `sessions/state.py`, `sessions/base_session_service.py`, `flows/llm_flows/tools/_batch_executor.py` e `evaluation/local_eval_service.py`).*
 
-### Implementações de Referência e Pergaminhos Relacionados
+### Pergaminhos Relacionados
 
-* **CARVALHO, Caio.** *adk-02-portfolio-desk: Google ADK Conversational Portfolio Agent with Scoped Session State, Event-Sourced Ledger & Characterization Tests*. Disponível em: [https://github.com/carvalhocaio/adk-02-portfolio-desk](https://github.com/carvalhocaio/adk-02-portfolio-desk).
-* **CARVALHO, Caio.** *adk-01-pit-wall: Google ADK Agent with Typed Async Function Tools & Trajectory Evals*. Disponível em: [https://github.com/carvalhocaio/adk-01-pit-wall](https://github.com/carvalhocaio/adk-01-pit-wall).
 * **CARVALHO, Caio.** *Engenharia de Contexto como Memória Virtual: Sessões, Artefatos e Caching*. Densho, 2026. Disponível em: [Engenharia de Contexto como Memória Virtual](../architecture/context-engineering-and-virtual-memory.md).
 * **CARVALHO, Caio.** *Confiabilidade em Filas Distribuídas, Idempotência e Transactional Outbox*. Densho, 2026. Disponível em: [Filas Distribuídas, Idempotência e Outbox](../architecture/distributed-queues-idempotency-and-outbox.md).
 * **CARVALHO, Caio.** *Concorrência Moderna em Python: Event Loop, Structured Concurrency e Isolamento CPU-Bound*. Densho, 2026. Disponível em: [Concorrência Moderna em Python](../software-engineering/modern-python-concurrency.md).
