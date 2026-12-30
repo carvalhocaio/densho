@@ -92,7 +92,7 @@ Em *Working Effectively with Legacy Code*, Michael Feathers formula o dilema cen
 A ruptura desse ciclo apoia-se em dois conceitos estruturais:
 
 * **Costura (*Seam*):** um ponto na arquitetura onde é possível observar ou interceptar o comportamento do programa sem editar o núcleo do código legado — como fronteiras HTTP, filas de mensageria, leitura de arquivos ou consultas ao banco de dados.
-* **Testes de Caracterização (*Characterization Tests*):** diferentemente dos testes de especificação e invariantes (como os aplicados no projeto *kurogane* para validar regras matemáticas de classificação HVI do algodão), um teste de caracterização não verifica se o sistema está correto segundo uma regra ideal, mas se ele continua produzindo exatamente as mesmas saídas que produzia antes. Como observa a Lei de Hyrum, com usuários suficientes, todo comportamento observável de uma interface — documentado ou não — torna-se dependência de algum consumidor.
+* **Testes de Caracterização (*Characterization Tests*):** diferentemente dos testes de especificação e invariantes (como os que validam regras matemáticas de cálculo e classificação), um teste de caracterização não verifica se o sistema está correto segundo uma regra ideal, mas se ele continua produzindo exatamente as mesmas saídas que produzia antes. Como observa a Lei de Hyrum, com usuários suficientes, todo comportamento observável de uma interface — documentado ou não — torna-se dependência de algum consumidor.
 
 ### 3. O Mito do *Big Bang Rewrite*
 
@@ -154,7 +154,7 @@ Toda skill robusta organiza-se em cinco blocos estruturais:
 
 ## Parte IV — Skills Puramente Cognitivas vs. Skills Híbridas
 
-Ao comparar a skill `doc-and-modernize` (apresentada no artigo do GitHub) com a arquitetura construída no repositório *kurogane* (`extract-behavior` e `mutation-hunt`), emerge uma distinção arquitetural fundamental no design de agentes: o espectro entre **skills puramente cognitivas** e **skills híbridas com ferramentas determinísticas**.
+Ao comparar a skill `doc-and-modernize` (apresentada no artigo do GitHub) com uma arquitetura que combina extração via AST e *mutation testing* (`extract-behavior` e `mutation-hunt`), emerge uma distinção arquitetural fundamental no design de agentes: o espectro entre **skills puramente cognitivas** e **skills híbridas com ferramentas determinísticas**.
 
 ### 1. Skills Puramente Cognitivas (Ex.: `doc-and-modernize`)
 
@@ -164,18 +164,18 @@ Uma skill puramente cognitiva opera exclusivamente por meio de linguagem natural
 * **Onde brilha:** em problemas abertos, exploratórios e heterogêneos, onde não existe um formato único de entrada. Um sistema legado pode estar escrito em Java, Cobol, PHP ou Node.js; tentar escrever um parser estático universal para diagnosticar qualquer arquitetura legada seria inviável. A flexibilidade semântica do LLM é exatamente o que permite interpretar um `Dockerfile` mal escrito, cruzar um script de deploy antigo com um `README` desatualizado e sintetizar um diagnóstico arquitetural coerente.
 * **Limitação estrutural:** sua precisão depende integralmente da disciplina de leitura do modelo e do tamanho da janela de contexto. Em bases de código muito extensas ou em tarefas que exigem contagem exata e verificação matemática, a ausência de código auxiliar determinístico expõe o agente ao risco de omissão ou erro estatístico.
 
-### 2. Skills Híbridas com Ferramentas Determinísticas (Ex.: *Kurogane*)
+### 2. Skills Híbridas com Ferramentas Determinísticas (Ex.: `extract-behavior` e `mutation-hunt`)
 
 Uma skill híbrida combina o protocolo cognitivo em Markdown com scripts e motores executáveis acoplados (`scripts/`), dividindo o trabalho segundo a natureza de cada tarefa: o código determinístico extrai fatos estruturais e métricas exatas; o LLM interpreta a semântica, formula hipóteses e sintetiza decisões.
 
-No *kurogane*, essa divisão aparece de forma clara em duas etapas:
+Em um pipeline de blindagem de testes, essa divisão aparece de forma clara em duas etapas:
 
-1. **`extract-behavior` + `ast_extractor.py`:** em vez de pedir ao modelo que leia arquivos Python manualmente e tente memorizar todas as assinaturas, exceções e desvios condicionais, o script `ast_extractor.py` percorre a Árvore Sintática Abstrata (*AST*) do código de domínio (como as regras de classificação HVI de algodão e grãos de soja) e entrega um mapa estrutural exato e sem perdas. O papel cognitivo da skill passa a ser exclusivamente traduzir essa estrutura verificada em invariantes de negócio legíveis (`BEHAVIOR.md`) e propriedades testáveis via `Hypothesis`.
+1. **`extract-behavior` + `ast_extractor.py`:** em vez de pedir ao modelo que leia arquivos Python manualmente e tente memorizar todas as assinaturas, exceções e desvios condicionais, o script `ast_extractor.py` percorre a Árvore Sintática Abstrata (*AST*) do código de domínio (como regras de cálculo e classificação) e entrega um mapa estrutural exato e sem perdas. O papel cognitivo da skill passa a ser exclusivamente traduzir essa estrutura verificada em invariantes de negócio legíveis (`BEHAVIOR.md`) e propriedades testáveis via `Hypothesis`.
 2. **`mutation-hunt` + `mutation_report.py`:** um LLM não consegue calcular mentalmente a taxa de mutantes sobreviventes nem inspecionar centenas de mutações geradas pelo `mutmut`. O script determinístico executa a bateria de mutações, filtra os sobreviventes e entrega apenas os *diffs* exatos que escaparam da suíte. A skill cognitiva entra apenas na etapa final: classificar se cada sobrevivente é um mutante equivalente ou uma lacuna real de teste (como erros de arredondamento `ROUND_HALF_UP`) e escrever o teste preciso para eliminá-lo.
 
 ### 3. Quadro Comparativo de Arquitetura
 
-| Critério Arquitetural | Skill Puramente Cognitiva (`doc-and-modernize`) | Skill Híbrida Determinística (*Kurogane*) |
+| Critério Arquitetural | Skill Puramente Cognitiva (`doc-and-modernize`) | Skill Híbrida Determinística (`extract-behavior` + `mutation-hunt`) |
 | :--- | :--- | :--- |
 | **Componentes principais** | `SKILL.md` + templates de saída + ferramentas padrão de leitura/shell. | `SKILL.md` + scripts dedicados (AST, parsers, motores de relatório) + suítes de verificação. |
 | **Natureza do problema** | Diagnóstico aberto, ambíguo, multi-linguagem e exploratório. | Análise profunda de domínio, geração de provas formais e fechamento de ciclos de qualidade. |
@@ -189,7 +189,7 @@ No *kurogane*, essa divisão aparece de forma clara em duas etapas:
 Na prática da engenharia de software, skills puramente cognitivas e skills híbridas não competem entre si — elas operam em estágios sequenciais de maturidade ao longo da mesma linha de montagem:
 
 1. **Na entrada do desconhecido (Níveis `L0` a `L2`):** utiliza-se uma skill puramente cognitiva (como a `doc-and-modernize`) para mapear o terreno hostil, resolver contradições entre arquivos de configuração, isolar as costuras externas (*seams*) e decidir onde aplicar `Keep`, `Upgrade`, `Swap` ou `Wrap`.
-2. **Na blindagem do núcleo extraído (Níveis `L3` a `L4`):** uma vez que o componente crítico foi isolado ou extraído para uma fatia moderna, entra em cena a skill híbrida (como a arquitetura do *kurogane*). Ela usa análise estática determinística para extrair cada bifurcação da regra de negócio, gera testes baseados em propriedades e valida a blindagem através de *mutation testing*.
+2. **Na blindagem do núcleo extraído (Níveis `L3` a `L4`):** uma vez que o componente crítico foi isolado ou extraído para uma fatia moderna, entra em cena a skill híbrida (como a dupla `extract-behavior` e `mutation-hunt`). Ela usa análise estática determinística para extrair cada bifurcação da regra de negócio, gera testes baseados em propriedades e valida a blindagem através de *mutation testing*.
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#18181b', 'primaryTextColor': '#f4f4f5', 'primaryBorderColor': '#ef4444', 'lineColor': '#a1a1aa', 'secondaryColor': '#27272a', 'tertiaryColor': '#0f0f11'}}}%%
@@ -244,7 +244,6 @@ Essa arquitetura completa fecha o ciclo da disciplina de engenharia aplicada a a
 * **QUAKENBUSH, Sam.** *How to choose the next safe step in application modernization*. The GitHub Blog, nov. 2026. Disponível em: <https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/>.
 * **GITHUB.** *Awesome Copilot — Agent Skills (`doc-and-modernize`)*. Repositório oficial. Disponível em: <https://github.com/github/awesome-copilot>.
 * **LUKIN, Alexander.** *PiggyMetrics: Microservice Architecture with Spring Boot, Spring Cloud and Docker*. Repositório de referência utilizado no estudo de caso. Disponível em: <https://github.com/sqshq/piggymetrics>.
-* **CARVALHO, Caio.** *Kurogane: AI-Driven Python Testing Pipeline (AST, Hypothesis & Mutation Testing)*. Disponível em: <https://github.com/carvalhocaio/kurogane>.
 
 ### Engenharia de Software e Sistemas Legados
 * **FEATHERS, Michael C.** *Working Effectively with Legacy Code*. Upper Saddle River: Prentice Hall, 2004. *(Base teórica para o Dilema do Código Legado, Costuras/Seams e Testes de Caracterização).*

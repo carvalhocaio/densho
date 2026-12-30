@@ -142,9 +142,8 @@ Para sustentar garantias *Zero-Trust* em produção, o ciclo de engenharia deve 
 * **GRESHAKE, Kai et al.** *Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection*. Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security (AISec '23), p. 79–90, nov. 2023. *(Taxonomia e demonstração empírica de injeção indireta em aplicações conectadas a ferramentas).*
 * **WILLISON, Simon.** *The Dual LLM Pattern for Building AI Assistants that Can Resist Prompt Injection*. 2023. Disponível em: [https://simonwillison.net/2023/Apr/25/dual-llm-pattern/](https://simonwillison.net/2023/Apr/25/dual-llm-pattern/). *(Separação arquitetural entre LLM em quarentena e LLM privilegiado).*
 
-### Implementação de Referência e Pergaminhos Relacionados
+### Pergaminhos Relacionados
 
-* **CARVALHO, Caio.** *cotton-claims-agent: Mail Triage Agent with LangGraph, Deterministic Escalation Backstops & Log Sanitization*. Disponível em: [https://github.com/carvalhocaio/cotton-claims-agent](https://github.com/carvalhocaio/cotton-claims-agent).
 * **CARVALHO, Caio.** *Modernização de Legados com IA — Escala de Segurança L0 a L4 e Skills Híbridas*. Densho, 2026. Disponível em: [Modernização de Legados com IA](legacy-modernization-with-ai.md).
 * **CARVALHO, Caio.** *Memória Arquitetural Local-First, Indexação Lexical e MCP*. Densho, 2026. Disponível em: [Memória Arquitetural Local-First, Indexação Lexical e MCP](../architecture/local-first-architectural-memory-mcp.md).
 * **CARVALHO, Caio.** *Qualidade de Oráculos de Teste, AST e Mutation Testing*. Densho, 2026. Disponível em: [Qualidade de Oráculos de Teste, AST e Mutation Testing](../software-engineering/test-oracle-quality-and-mutation-testing.md).
