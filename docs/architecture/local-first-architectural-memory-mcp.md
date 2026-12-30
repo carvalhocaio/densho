@@ -60,7 +60,7 @@ Aplicando os sete ideais do paradigma **Local-First Software** formulados por Kl
 
 O paradigma padrão de *Retrieval-Augmented Generation* (RAG) converte trechos arbitrários de texto em vetores densos de alta dimensão para medir similaridade de cosseno. Embora eficaz para prosa em linguagem natural com alta variação sinonímica, a busca puramente vetorial sofre severas distorções quando aplicada a código-fonte e manifestos de arquitetura:
 
-* **Destruição de identificadores exatos:** nomes compostos de pacotes, variáveis de ambiente, chaves YAML (`VAULT_AUTO_SYNC_HOURS`), códigos de erro (`SQLITE_BUSY`), rotas HTTP ou nomes de repositórios (`karasu-eval`) são frequentemente fragmentados em *subwords* sem significado semântico claro no espaço latente.
+* **Destruição de identificadores exatos:** nomes compostos de pacotes, variáveis de ambiente, chaves YAML (`VAULT_AUTO_SYNC_HOURS`), códigos de erro (`SQLITE_BUSY`), rotas HTTP ou nomes de repositórios (`go-template`) são frequentemente fragmentados em *subwords* sem significado semântico claro no espaço latente.
 * **Heurísticas frágeis de *chunking*:** fatiar arquivos de código por contagem fixa de caracteres ou tokens rompe fronteiras sintáticas e dilui a relação entre o título de um módulo, seus metadados e sua implementação.
 * **Deriva e custo de índice (*Index Drift*):** manter um banco vetorial sincronizado exige modelos de *embedding* (locais em GPU ou via API remota), gerando latência na reindexação a cada *commit* e risco de dessincronização entre o vetor armazenado e a árvore Git atual.
 
@@ -82,7 +82,7 @@ Os parâmetros da equação governam dois comportamentos críticos na indexaçã
 * **Normalização por comprimento ($b \in [0, 1]$):** penaliza documentos muito maiores que o comprimento médio $\text{avgdl}$ do corpus, evitando que arquivos extensos dominem o ranqueamento apenas pelo volume bruto de tokens.
 * **Ponderação estrutural por coluna no FTS5:** ao modelar o índice virtual com colunas distintas — `repo_name`, `repo_description`, `repo_topics`, `file_path` e `content` — e aplicar pesos explícitos na função `bm25(files_fts, 10.0, 5.0, 6.0, 4.0, 1.0)`, correspondências em nomes de repositório, tópicos e caminhos estruturais (`README.md`, `pyproject.toml`, `Makefile`) superam menções incidentais no corpo de arquivos de teste. (Por convenção interna do SQLite FTS5, o valor retornado é negativado para permitir ordenação crescente direta via `ORDER BY score`.)
 
-Consultas contendo hífens ou operadores reservados (como `github-vault` ou `karasu-eval`) devem passar por sanitização léxica prévia antes da cláusula `MATCH`, prevenindo interpretações espúrias de negação booleana pelo *parser* do FTS5.
+Consultas contendo hífens ou operadores reservados (como `github-vault` ou `go-template`) devem passar por sanitização léxica prévia antes da cláusula `MATCH`, prevenindo interpretações espúrias de negação booleana pelo *parser* do FTS5.
 
 ### 3. Quadro Comparativo: Lexical (BM25 / FTS5) vs. Vetorial Denso
 

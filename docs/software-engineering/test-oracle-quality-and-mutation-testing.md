@@ -143,7 +143,7 @@ Se um operador de mutação alterar `>=` para `>`, quando `excess_moisture == De
 
 ---
 
-## Parte IV — O Pipeline Fechado de Blindagem (*Kurogane*)
+## Parte IV — O Pipeline Fechado de Blindagem
 
 ### 1. Arquitetura do Ciclo de Refinamento
 
@@ -180,9 +180,8 @@ Para atingir o nível de segurança **L4** (barreira automatizada de alta confia
 * **MACIVER, David R.; HATFIELD-DODDS, Zac.** *Hypothesis: A new approach to property-based testing*. Journal of Open Source Software, v. 4, n. 43, p. 1891, 2019.
 * **RICE, Henry Gordon.** *Classes of Recursively Enumerable Sets and Their Decision Problems*. Transactions of the American Mathematical Society, v. 74, n. 2, p. 358–366, 1953. *(Base teórica para a indecidibilidade da equivalência semântica entre programas).*
 
-### Implementação de Referência e Pergaminhos Relacionados
+### Pergaminhos Relacionados
 
-* **CARVALHO, Caio.** *Kurogane: AI-Driven Python Testing Pipeline (AST, Hypothesis & Mutation Testing)*. Disponível em: [https://github.com/carvalhocaio/kurogane](https://github.com/carvalhocaio/kurogane).
 * **CARVALHO, Caio.** *Modernização de Legados com IA — Escala de Segurança L0 a L4 e Skills Híbridas*. Densho, 2026. Disponível em: [Modernização de Legados com IA](../ai-agents/legacy-modernization-with-ai.md).
 * **CARVALHO, Caio.** *Memória Arquitetural Local-First, Indexação Lexical e MCP*. Densho, 2026. Disponível em: [Memória Arquitetural Local-First, Indexação Lexical e MCP](../architecture/local-first-architectural-memory-mcp.md).
 * **CARVALHO, Caio.** *Engenharia de Avaliação de LLMs, Eval Harnesses e Meta-Avaliação*. Densho, 2026. Disponível em: [Engenharia de Avaliação de LLMs, Eval Harnesses e Meta-Avaliação](../ai-agents/llm-eval-harnesses-and-meta-evaluation.md).

@@ -146,7 +146,6 @@ Onde $p_o$ é a proporção observada de concordância entre juiz e humano, e $p
 
 ### Implementações de Referência e Pergaminhos Relacionados
 
-* **CARVALHO, Caio.** *karasu-eval: Framework-Agnostic LLM Evaluation Harness and Deterministic CI Release Gate*. Disponível em: [https://github.com/carvalhocaio/karasu-eval](https://github.com/carvalhocaio/karasu-eval).
 * **CARVALHO, Caio.** *adk-00-hello-trench: Tool-Free Google ADK LlmAgent & Behavioral Eval Suite*. Disponível em: [https://github.com/carvalhocaio/adk-00-hello-trench](https://github.com/carvalhocaio/adk-00-hello-trench).
 * **CARVALHO, Caio.** *adk-01-pit-wall: Google ADK Agent with Typed Async Function Tools & Trajectory Evals*. Disponível em: [https://github.com/carvalhocaio/adk-01-pit-wall](https://github.com/carvalhocaio/adk-01-pit-wall).
 * **CARVALHO, Caio.** *Anatomia Formal do Agentic Loop e Ergonomia de Ferramentas (ACI)*. Densho, 2026. Disponível em: [Anatomia Formal do Agentic Loop e Ergonomia de Ferramentas (ACI)](agentic-loop-and-tool-ergonomics.md).

@@ -144,9 +144,8 @@ Melhorar o esquema, a semântica dos nomes e as mensagens de retorno de uma ferr
 * **ANTHROPIC.** *Building Effective Agents (Agent-Computer Interface Design)*. Anthropic Engineering, dez. 2024. Disponível em: [https://www.anthropic.com/engineering/building-effective-agents](https://www.anthropic.com/engineering/building-effective-agents). *(Fundamentos de design de ACI e preferências por loops simples e explícitos sobre abstrações opacas).*
 * **RUSSELL, Stuart; NORVIG, Peter.** *Artificial Intelligence: A Modern Approach*. 4. ed. Hoboken: Pearson, 2020. *(Fundamentos formais de agentes baseados em utilidade, estados e ambientes parcialmente observáveis).*
 
-### Implementação de Referência e Pergaminhos Relacionados
+### Pergaminhos Relacionados
 
-* **CARVALHO, Caio.** *karasu-scout: Agronomic Decision-Support AI Agent Built Around an Explicit, Framework-Free Agentic Loop*. Disponível em: [https://github.com/carvalhocaio/karasu-scout](https://github.com/carvalhocaio/karasu-scout).
 * **CARVALHO, Caio.** *Modernização de Legados com IA — Escala de Segurança L0 a L4 e Skills Híbridas*. Densho, 2026. Disponível em: [Modernização de Legados com IA](legacy-modernization-with-ai.md).
 * **CARVALHO, Caio.** *Arquitetura Zero-Trust para Agentes e Contenção de Entradas Hostis*. Densho, 2026. Disponível em: [Arquitetura Zero-Trust para Agentes e Contenção de Entradas Hostis](zero-trust-agent-triage-and-boundaries.md).
 * **CARVALHO, Caio.** *Memória Arquitetural Local-First, Indexação Lexical e MCP*. Densho, 2026. Disponível em: [Memória Arquitetural Local-First, Indexação Lexical e MCP](../architecture/local-first-architectural-memory-mcp.md).
