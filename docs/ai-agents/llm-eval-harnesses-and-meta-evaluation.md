@@ -93,7 +93,7 @@ Quando um caso falha na ponta, torna-se impossível determinar se o problema res
 
 ### 2. Estratégia de Isolamento sem Ferramentas (*Tool-Free Isolation*)
 
-Seguindo o princípio experimental de isolamento de variáveis, o ciclo disciplinado de desenvolvimento valida primeiro o núcleo cognitivo — por exemplo, um `LlmAgent` no Google ADK desprovido de ferramentas externas com efeitos colaterais (como no padrão do módulo `adk-00-hello-trench`) — contra um estado sintético controlado e casos adversariais, antes de introduzir ferramentas tipadas (como no módulo `adk-01-pit-wall`).
+Seguindo o princípio experimental de isolamento de variáveis, o ciclo disciplinado de desenvolvimento valida primeiro o núcleo cognitivo — por exemplo, um `LlmAgent` no Google ADK desprovido de ferramentas externas com efeitos colaterais — contra um estado sintético controlado e casos adversariais, antes de introduzir ferramentas tipadas.
 
 Nessa etapa isolada, um erro crítico de design é misturar conhecimento factual e comportamento na mesma rubrica:
 
@@ -144,10 +144,8 @@ Onde $p_o$ é a proporção observada de concordância entre juiz e humano, e $p
 * **SHANKAR, Shreya et al.** *Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences*. Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology (UIST), 2024. *(Fundamentos de meta-avaliação, conjuntos de calibração e alinhamento de rubricas).*
 * **ANTHROPIC.** *Demystifying Evals for AI Agents*. Anthropic Engineering, 2025. *(Guia arquitetural de graders determinísticos, trajetórias e ciclos contínuos de avaliação).*
 
-### Implementações de Referência e Pergaminhos Relacionados
+### Pergaminhos Relacionados
 
-* **CARVALHO, Caio.** *adk-00-hello-trench: Tool-Free Google ADK LlmAgent & Behavioral Eval Suite*. Disponível em: [https://github.com/carvalhocaio/adk-00-hello-trench](https://github.com/carvalhocaio/adk-00-hello-trench).
-* **CARVALHO, Caio.** *adk-01-pit-wall: Google ADK Agent with Typed Async Function Tools & Trajectory Evals*. Disponível em: [https://github.com/carvalhocaio/adk-01-pit-wall](https://github.com/carvalhocaio/adk-01-pit-wall).
 * **CARVALHO, Caio.** *Anatomia Formal do Agentic Loop e Ergonomia de Ferramentas (ACI)*. Densho, 2026. Disponível em: [Anatomia Formal do Agentic Loop e Ergonomia de Ferramentas (ACI)](agentic-loop-and-tool-ergonomics.md).
 * **CARVALHO, Caio.** *Arquitetura Zero-Trust para Agentes e Contenção de Entradas Hostis*. Densho, 2026. Disponível em: [Arquitetura Zero-Trust para Agentes e Contenção de Entradas Hostis](zero-trust-agent-triage-and-boundaries.md).
 * **CARVALHO, Caio.** *Modernização de Legados com IA — Escala de Segurança L0 a L4 e Skills Híbridas*. Densho, 2026. Disponível em: [Modernização de Legados com IA](legacy-modernization-with-ai.md).
